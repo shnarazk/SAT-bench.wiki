@@ -1,5 +1,7 @@
 Welcome to the SAT-bench wiki!
 
+## Nix overlay: sat-bench.nix
+
 ```nix
 self: super:
 let
